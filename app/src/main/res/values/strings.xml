@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Fitness Project</string>
+    <string name="gym_mode_on">Gym Mode\n\t\t\t\t\t\t\t\t\t\t\t\t <font color="#1F779E">O</font>n</string>
+    <string name="get_started">Get Started</string>
+    <string name="fitness_tracker_header"><font color="#1F779E">F</font>itness <font color="#1F779E">T</font>racker</string>
+    <string name="login"><font color="#1F779E">L</font>ogin</string>
+    <string name="example_gmail_com">example@gmail.com</string>
+    <string name="login_login">Login</string>
+    <string name="register">Register</string>
+    <string name="register_page"><font color="#1F779E">R</font>egister</string>
+    <string name="Username">Username</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="long_text">Push yourself, \n\nbecause no one else will do it for you. \n\nStrength doesn’t come from comfort—it comes from effort...</string>
+    <string name="don_t_have_an_account">Don\'t Have an Account?</string>
+    <string name="register_login">Login</string>
+    <string name="home">Home</string>
+    <string name="records">Records</string>
+    <string name="goals">Goals</string>
+    <string name="profile">Profile</string>
+    <string name="walking">Walking</string>
+</resources>

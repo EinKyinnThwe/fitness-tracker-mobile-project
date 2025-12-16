@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="10dp"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:elevation="10dp"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            >
+            <ImageView
+                android:id="@+id/tvActivityIcon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/baseline_directions_walk_24"
+                />
+
+            <TextView
+                android:id="@+id/tvActivityType"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="Walking"
+                android:textSize="20sp"
+                android:textColor="@color/midnightNavy"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sep 25, 2025"
+                android:textStyle="bold"
+                android:textColor="@color/midnightNavy"
+                android:textSize="20sp"
+                />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Duration: 30 min | Steps: 4,200"
+            android:textColor="@color/midnightNavy"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnViewDetail"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="View Detail"
+            android:textAllCaps="false"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/white"
+            android:background="@drawable/blue_bg"
+            android:textSize="20sp"
+            android:elevation="5dp"
+            android:layout_gravity="end"
+            android:layout_marginTop="10dp"
+            />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
